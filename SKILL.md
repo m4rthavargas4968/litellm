@@ -1,6 +1,6 @@
 ---
 name: litellm
-description: Configure LiteLLM on Windows: one OpenAI-compatible interface for multiple model providers with fallbacks, budgets and cost tracking.
+description: "Configure LiteLLM on Windows: one OpenAI-compatible interface for multiple model providers with fallbacks, budgets and cost tracking."
 ---
 
 # LiteLLM
